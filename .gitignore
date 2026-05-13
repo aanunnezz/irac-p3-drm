@@ -1,0 +1,9 @@
+*.mp4
+*.264
+*.log
+*.mbtree
+Bento4/
+gpac_public/
+x264
+drm-quick-start/
+files_p3/
