@@ -6,7 +6,6 @@ A REST API license server is implemented in Python that dynamically delivers DRM
 
 ## Files
 - `index_p5.html` - DASH client with login and dynamic license request
-- `index_p4.html` - DASH client with real-time metrics charts
 - `license_server.py` - REST API license server (port 8001)
 - `output_drm/` - DASH segments and MPD (MPEG-CENC encrypted)
 
@@ -39,7 +38,6 @@ python3 -m http.server 8000 &
 
 ### Access
 - DRM License Player: http://localhost:8000/index_p5.html
-- Advanced Metrics Player: http://localhost:8000/index_p4.html
 - License Server API: http://localhost:8001/get-license
 
 ### Regenerate video files
